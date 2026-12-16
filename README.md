@@ -46,7 +46,7 @@ By default srsran-snap apps will log to `/var/snap/srsran/current/`.
 
 To build this snap, you will need a machine with the following requirements:
 - Processor: x86-64 dual-core processor
-- OS: Ubuntu >= 20.04
+- OS: Ubuntu >= 26.04
 - Memory: 8GB RAM
 
 Run

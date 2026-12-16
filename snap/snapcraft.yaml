@@ -1,6 +1,6 @@
 name: srsran
-base: core22
-version: '23.11'
+base: core26
+version: '26.10'
 summary: srsRAN is a 4G software radio suite developed by SRS.
 description: |
   srsRAN is a free and open-source 4G software radio suite.
@@ -72,7 +72,7 @@ parts:
       - -DGCC_ARCH=x86-64
     source: https://github.com/srsran/srsRAN_4G
     source-type: git
-    source-tag: release_23_11
+    source-tag: release_26_10
     build-packages:
       - cmake
       - build-essential
@@ -84,11 +84,12 @@ parts:
       - libfftw3-dev
     stage-packages:
       - libzmq5
-      - libboost-program-options1.74.0
+      - libboost-program-options1.90.0
+      - libboost-container1.90.0
       - libsctp1
       - libfftw3-single3
-      - libmbedcrypto7
-      - libconfig++9v5
-      - libasan6
+      - libmbedcrypto16
+      - libconfig++11
+      - libasan8
     prime:
       - -usr/include
